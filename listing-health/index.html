@@ -136,28 +136,35 @@
 
     <h2>What it checks</h2>
     <ul>
-      <li>Broken images and broken links in product descriptions.</li>
-      <li>Leftover code from apps you have uninstalled.</li>
-      <li>Placeholder titles and descriptions left over from a template or import.</li>
-      <li>Price inconsistencies, such as a compare-at price that is lower than the price.</li>
-      <li>Images with missing alt text.</li>
-      <li>Images hosted somewhere fragile, like Dropbox or Google Drive, that can stop loading without warning.</li>
+      <li>Products with no images, or a blurry low-resolution main image.</li>
+      <li>Images with missing alt text, and the same image uploaded twice.</li>
+      <li>Placeholder or test products left live: &ldquo;Copy of&hellip;&rdquo;, &ldquo;Untitled&rdquo;, &ldquo;lorem ipsum&rdquo; descriptions.</li>
+      <li>Empty or very short descriptions.</li>
+      <li>Price mistakes: products you can buy for $0, and &ldquo;compare at&rdquo; prices lower than the actual price.</li>
+      <li>Description images that load over insecure <code>http://</code> or from Dropbox, Google Drive or a local file, and can stop showing without warning.</li>
+      <li>Stray or double spaces in product titles.</li>
     </ul>
 
     <h2>One-click fixes, only when you approve</h2>
     <p>For problems the app can fix safely, Listing Health shows you exactly what will change before anything is written. You approve each fix, and every fix is logged so you can undo it. Anything it can't fix safely is left for you, with a note on what to change.</p>
     <p>Listing Health never changes your prices, inventory or product visibility automatically.</p>
 
+    <h2>Monitoring and email alerts</h2>
+    <p>On Pro, Listing Health keeps watching after the first scan. When you edit a product, it re-checks that product; once a day it checks your whole store. If something new breaks, you see it in the app and get one short email from alerts@goodworkyay.com &mdash; at most every few hours, only for serious problems unless you ask for everything. You choose the address, or turn alerts off, in the app.</p>
+
+    <h2>Tell us what to build next</h2>
+    <p>Inside the app, vote for the features you want most or send us a suggestion. We build the most-wanted first.</p>
+
     <h2>Pricing</h2>
     <ul>
-      <li><strong>Free</strong> &mdash; up to 25 products.</li>
-      <li><strong>Pro</strong> &mdash; $1/month, with a 7-day free trial.</li>
+      <li><strong>Free</strong> &mdash; scans your first 25 products and shows the fixes it would make.</li>
+      <li><strong>Pro</strong> &mdash; $1/month after a 7-day free trial: every product, one-click fixes with undo, and monitoring with email alerts.</li>
     </ul>
     <p>Billing is handled by Shopify and appears on your Shopify invoice.</p>
 
     <h2>FAQ</h2>
     <p><strong>How do I uninstall Listing Health?</strong><br />In your Shopify admin, go to Settings &rarr; Apps, find Listing Health, and choose Uninstall. Any paid plan stops when you uninstall.</p>
-    <p><strong>What happens to my data when I uninstall?</strong><br />The app's access to your store is removed right away. Your scan results and the log of fixes you applied are deleted when Shopify asks us to erase your store's data, about 48 hours after you uninstall, so a quick reinstall keeps your history. Details are in the <a href="/listing-health/privacy">privacy policy</a>.</p>
+    <p><strong>What happens to my data when I uninstall?</strong><br />The app's access to your store is removed right away. Your scan results, alerts, alert settings, feedback and the log of fixes you applied are deleted when Shopify asks us to erase your store's data, about 48 hours after you uninstall, so a quick reinstall keeps your history. Details are in the <a href="/listing-health/privacy">privacy policy</a>.</p>
     <p><strong>Can I undo a fix?</strong><br />Yes. Every fix is logged with the value before and after, and you can undo it from the app. If the field was edited again after the fix, undo stops rather than overwrite that newer change. When a fix copied an image into your Shopify Files, undo restores the original description and the copied image stays in Files.</p>
 
     <h2>Support</h2>
