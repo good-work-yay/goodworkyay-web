@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Listing Health</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 28px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+
+    .logo-icon { font-size: 1.5rem; }
+
+    .logo-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    nav a {
+      font-size: 0.9rem;
+      color: #555;
+      text-decoration: none;
+      margin-left: 32px;
+    }
+
+    nav a:hover { color: #1a1a1a; }
+
+    main {
+      flex: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: #aaa;
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-top: 40px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 0 0 12px 20px;
+    }
+
+    ul li {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.75;
+    }
+
+    a { color: #4f46e5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      padding: 32px 48px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #aaa;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    footer a { color: #aaa; text-decoration: none; }
+    footer a:hover { color: #555; }
+
+    @media (max-width: 600px) {
+      header { padding: 20px; }
+      nav a { margin-left: 16px; }
+      footer { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="/">
+      <span class="logo-icon">&#129658;</span>
+      <span class="logo-text">Listing Health</span>
+    </a>
+    <nav>
+      <a href="/listing-health/">Listing Health</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 1, 2026</p>
+
+    <p>Listing Health is a Shopify app by GoodWork, LLC, trading as Good Work Yay ("we," "our," or "us"). It checks a store's product listings for errors and, when the merchant approves, fixes them. This policy explains what data the app accesses, what it stores, and when that data is deleted.</p>
+
+    <h2>1. Permissions We Request</h2>
+    <p>When you install Listing Health, Shopify asks you to grant these permissions:</p>
+    <ul>
+      <li><strong>read_products</strong> &mdash; to read your products and check them for errors.</li>
+      <li><strong>write_products</strong> &mdash; to apply a fix to a product, only after you approve that fix.</li>
+      <li><strong>write_files</strong> &mdash; to copy an image into your store's Shopify Files, only when you approve a fix for an image hosted somewhere fragile (such as Dropbox or Google Drive).</li>
+    </ul>
+    <p>The app does not request access to your customers or orders.</p>
+
+    <h2>2. Information We Store</h2>
+    <ul>
+      <li><strong>Your shop domain and access token</strong> &mdash; the credentials Shopify issues so the app can work with your store.</li>
+      <li><strong>Scan results</strong> &mdash; for each product with a problem: the product ID, title and handle, the type of problem, and the evidence for it (for example, the broken image URL).</li>
+      <li><strong>A fix log</strong> &mdash; for each fix you approve: the product and the field changed, the value before and after, and when it was applied or undone. This is what makes undo possible.</li>
+    </ul>
+
+    <h2>3. Customer Data</h2>
+    <p>Listing Health collects and stores no personal data about your customers. When Shopify sends a customer data request (<em>customers/data_request</em>) or a customer erasure request (<em>customers/redact</em>), there is nothing stored about that customer to return or delete.</p>
+
+    <h2>4. Changes to Your Store</h2>
+    <p>The app writes to your store only when you approve a specific fix, after showing you exactly what will change. It never changes prices, inventory or product visibility automatically. Images are copied into your Shopify Files only when you approve that fix.</p>
+
+    <h2>5. Data Retention and Deletion</h2>
+    <ul>
+      <li><strong>When you uninstall</strong> &mdash; your access token is deleted, so the app can no longer reach your store.</li>
+      <li><strong>About 48 hours after you uninstall</strong> &mdash; Shopify sends a store erasure request (<em>shop/redact</em>), and we delete your scan results and any remaining session data.</li>
+      <li><strong>Fix log</strong> &mdash; the log of fixes is not deleted automatically at this time. Email us at <a href="mailto:hello@goodworkyay.com">hello@goodworkyay.com</a> and we will delete it.</li>
+    </ul>
+
+    <h2>6. Billing</h2>
+    <p>Paid plans are billed through Shopify. Shopify handles payment, and we never see your card details.</p>
+
+    <h2>7. Hosting and Sharing</h2>
+    <p>The app's data is stored with our hosting provider. We do not sell your data or share it with anyone else, and we do not use it for advertising.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>If this changes, we will update this page and the date above.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>Questions or deletion requests? Reach us at <a href="mailto:hello@goodworkyay.com">hello@goodworkyay.com</a>.</p>
+  </main>
+
+  <footer>
+    <p>
+      © 2026 GoodWork, LLC
+      &nbsp;·&nbsp;
+      <a href="mailto:hello@goodworkyay.com">hello@goodworkyay.com</a>
+      &nbsp;·&nbsp;
+      <a href="/privacy">Website Privacy</a>
+      &nbsp;·&nbsp;
+      <a href="/terms">Terms</a>
+    </p>
+  </footer>
+
+</body>
+</html>

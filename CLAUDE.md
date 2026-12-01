@@ -24,6 +24,9 @@ dot-threads/
 tide-sort/
   index.html            # Tide Sort product + support page
   privacy.html          # Tide Sort app privacy policy (AdMob)
+listing-health/
+  index.html            # Listing Health (Shopify app) product + support page
+  privacy.html          # Listing Health app privacy policy (Shopify scopes, data deletion)
 ```
 
 Every page carries the same header nav and footer. The footer names the legal

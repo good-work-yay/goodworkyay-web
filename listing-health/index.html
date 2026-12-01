@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listing Health — find and fix Shopify listing errors</title>
+  <meta name="description" content="Listing Health is a Shopify app by GoodWork, LLC that finds errors on your product pages and fixes them with your approval." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 28px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+
+    .logo-icon { font-size: 1.5rem; }
+
+    .logo-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    nav a {
+      font-size: 0.9rem;
+      color: #555;
+      text-decoration: none;
+      margin-left: 32px;
+    }
+
+    nav a:hover { color: #1a1a1a; }
+
+    main {
+      flex: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: #aaa;
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-top: 40px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 0 0 12px 20px;
+    }
+
+    ul li {
+      font-size: 1rem;
+      color: #444;
+      line-height: 1.75;
+    }
+
+    a { color: #4f46e5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      padding: 32px 48px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #aaa;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    footer a { color: #aaa; text-decoration: none; }
+    footer a:hover { color: #555; }
+
+    @media (max-width: 600px) {
+      header { padding: 20px; }
+      nav a { margin-left: 16px; }
+      footer { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="/">
+      <span class="logo-icon">&#129658;</span>
+      <span class="logo-text">Listing Health</span>
+    </a>
+    <nav>
+      <a href="/listing-health/">Listing Health</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Listing Health</h1>
+    <p class="updated">Find and fix errors on your Shopify product pages &middot; Coming soon to the Shopify App Store</p>
+
+    <p>Listing Health is a Shopify app by GoodWork, LLC. It checks your product listings for the small mistakes that cost sales and that are easy to miss once a product is live, then helps you fix them.</p>
+
+    <h2>What it checks</h2>
+    <ul>
+      <li>Broken images and broken links in product descriptions.</li>
+      <li>Leftover code from apps you have uninstalled.</li>
+      <li>Placeholder titles and descriptions left over from a template or import.</li>
+      <li>Price inconsistencies, such as a compare-at price that is lower than the price.</li>
+      <li>Images with missing alt text.</li>
+      <li>Images hosted somewhere fragile, like Dropbox or Google Drive, that can stop loading without warning.</li>
+    </ul>
+
+    <h2>One-click fixes, only when you approve</h2>
+    <p>For problems the app can fix safely, Listing Health shows you exactly what will change before anything is written. You approve each fix, and every fix is logged so you can undo it. Anything it can't fix safely is left for you, with a note on what to change.</p>
+    <p>Listing Health never changes your prices, inventory or product visibility automatically.</p>
+
+    <h2>Pricing</h2>
+    <ul>
+      <li><strong>Free</strong> &mdash; up to 25 products.</li>
+      <li><strong>Pro</strong> &mdash; $1/month, with a 7-day free trial.</li>
+    </ul>
+    <p>Billing is handled by Shopify and appears on your Shopify invoice.</p>
+
+    <h2>FAQ</h2>
+    <p><strong>How do I uninstall Listing Health?</strong><br />In your Shopify admin, go to Settings &rarr; Apps, find Listing Health, and choose Uninstall. Any paid plan stops when you uninstall.</p>
+    <p><strong>What happens to my data when I uninstall?</strong><br />The app's access to your store is removed right away. Your scan results are deleted when Shopify asks us to erase your store's data, about 48 hours after you uninstall, so a quick reinstall keeps your history. The log of fixes you applied is not erased automatically yet; email us and we will delete it. Details are in the <a href="/listing-health/privacy">privacy policy</a>.</p>
+    <p><strong>Can I undo a fix?</strong><br />Yes. Every fix is logged with the value before and after, and you can undo it from the app. If the field was edited again after the fix, undo stops rather than overwrite that newer change. When a fix copied an image into your Shopify Files, undo restores the original description and the copied image stays in Files.</p>
+
+    <h2>Support</h2>
+    <p>Questions, bugs or feature requests? Email <a href="mailto:hello@goodworkyay.com">hello@goodworkyay.com</a> and a real person will get back to you.</p>
+
+    <h2>Privacy</h2>
+    <p>Listing Health reads your product data to check it, and collects no personal data about your customers. Read the <a href="/listing-health/privacy">Listing Health privacy policy</a>.</p>
+  </main>
+
+  <footer>
+    <p>
+      © 2026 GoodWork, LLC
+      &nbsp;·&nbsp;
+      <a href="mailto:hello@goodworkyay.com">hello@goodworkyay.com</a>
+      &nbsp;·&nbsp;
+      <a href="/privacy">Website Privacy</a>
+      &nbsp;·&nbsp;
+      <a href="/terms">Terms</a>
+    </p>
+  </footer>
+
+</body>
+</html>
