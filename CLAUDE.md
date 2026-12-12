@@ -24,6 +24,9 @@ dot-threads/
 tide-sort/
   index.html            # Tide Sort product + support page
   privacy.html          # Tide Sort app privacy policy (AdMob)
+night-sudoku/
+  index.html            # Night Sudoku product + support page
+  privacy.html          # Night Sudoku app privacy policy (AdMob banner/interstitial/rewarded, Remove ads IAP)
 listing-health/
   index.html            # Listing Health (Shopify app) product + support page
   privacy.html          # Listing Health app privacy policy (Shopify scopes, data deletion)
